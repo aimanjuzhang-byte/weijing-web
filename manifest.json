@@ -1,0 +1,17 @@
+{
+  "name": "微境 · 治愈微景观氛围屏",
+  "short_name": "微境",
+  "description": "实时三维治愈风微景观、雨雪昼夜光影、白噪音与音频律动氛围屏",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d131a",
+  "theme_color": "#0d131a",
+  "icons": [
+    {
+      "src": "./assets/apple-touch-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
